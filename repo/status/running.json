@@ -1,0 +1,17 @@
+{
+  "/etc/issue.net": "Zorin OS 18.1",
+  "commandLine": [
+    "/home/anita/fdroid-env/bin/fdroid update"
+  ],
+  "stages": {
+    "delete_disabled_builds": 1796103346109,
+    "index.make repo": 1796103346122,
+    "prepare_apps repo": 1796103346118,
+    "process_apks": 1796103346110,
+    "read_added_date_from_all_apks": 1796103346116,
+    "remove_apks": 1796103346115,
+    "scan_repo_files": 1796103346113
+  },
+  "startTimestamp": 1796124946000,
+  "subcommand": "update"
+}
